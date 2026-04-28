@@ -1,0 +1,1 @@
+El proyecto consiste en una aplicación Android desarrollada con Jetpack Compose, el kit de herramientas moderno de Google para crear interfaces nativas. La aplicación implementa un flujo de navegación lineal y cíclico entre tres pantallas principales: Inicio, Detalle y Perfil.
